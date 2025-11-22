@@ -1,0 +1,141 @@
+[2025-11-21 22:48:27] INFO: Starting backup: test_data -> ./backups/daily/backup-2025-11-21_22-48-27.tar.gz
+[2025-11-21 22:48:27] SUCCESS: Backup created: ./backups/daily/backup-2025-11-21_22-48-27.tar.gz
+[2025-11-21 22:48:27] INFO: Verifying checksum for backup-2025-11-21_22-48-27.tar.gz
+./backups/daily/backup-2025-11-21_22-48-27.tar.gz: OK
+[2025-11-21 22:48:27] INFO: Checksum OK: backup-2025-11-21_22-48-27.tar.gz
+[2025-11-21 22:48:27] INFO: Archive integrity test passed: backup-2025-11-21_22-48-27.tar.gz
+[2025-11-21 22:48:27] INFO: Running cleanup (daily=7 weekly=4 monthly=3)
+[2025-11-21 22:48:27] INFO: Cleanup finished
+[2025-11-21 22:48:27] INFO: Backup job finished
+[2025-11-21 22:56:28] INFO: Starting backup: /home/shivanagouda/backup-system/test_data -> ./backups/daily/backup-2025-11-21_22-56-28.tar.gz
+[2025-11-21 22:56:28] SUCCESS: Backup created: ./backups/daily/backup-2025-11-21_22-56-28.tar.gz
+[2025-11-21 22:56:28] INFO: Verifying checksum for backup-2025-11-21_22-56-28.tar.gz
+./backups/daily/backup-2025-11-21_22-56-28.tar.gz: OK
+[2025-11-21 22:56:28] INFO: Checksum OK: backup-2025-11-21_22-56-28.tar.gz
+[2025-11-21 22:56:28] INFO: Archive integrity test passed: backup-2025-11-21_22-56-28.tar.gz
+[2025-11-21 22:56:28] INFO: Running cleanup (daily=7 weekly=4 monthly=3)
+[2025-11-21 22:56:29] INFO: Cleanup finished
+[2025-11-21 22:56:29] INFO: Backup job finished
+[2025-11-21 23:10:22] INFO: Running in DRY-RUN mode
+[2025-11-21 23:10:22] DRYRUN: Would create backup of test_data -> ./backups/daily/backup-2025-11-21_23-10-22.tar.gz (excludes: .git,node_modules,.cache)
+[2025-11-21 23:10:22] INFO: Running cleanup (daily=7 weekly=4 monthly=3)
+[2025-11-21 23:10:22] INFO: Cleanup finished
+[2025-11-21 23:10:22] INFO: Backup job finished
+[2025-11-21 23:10:47] INFO: Starting backup: test_data -> ./backups/daily/backup-2025-11-21_23-10-47.tar.gz
+[2025-11-21 23:10:47] SUCCESS: Backup created: ./backups/daily/backup-2025-11-21_23-10-47.tar.gz
+[2025-11-21 23:10:47] INFO: Verifying checksum for backup-2025-11-21_23-10-47.tar.gz
+./backups/daily/backup-2025-11-21_23-10-47.tar.gz: OK
+[2025-11-21 23:10:47] INFO: Checksum OK: backup-2025-11-21_23-10-47.tar.gz
+[2025-11-21 23:10:47] INFO: Archive integrity test passed: backup-2025-11-21_23-10-47.tar.gz
+[2025-11-21 23:10:48] INFO: Running cleanup (daily=7 weekly=4 monthly=3)
+[2025-11-21 23:10:48] INFO: Cleanup finished
+[2025-11-21 23:10:48] INFO: Backup job finished
+[2025-11-21 23:12:12] INFO: Starting backup: test_data -> ./backups/daily/backup-2025-11-21_23-12-12.tar.gz
+[2025-11-21 23:12:12] SUCCESS: Backup created: ./backups/daily/backup-2025-11-21_23-12-12.tar.gz
+[2025-11-21 23:12:12] INFO: Verifying checksum for backup-2025-11-21_23-12-12.tar.gz
+./backups/daily/backup-2025-11-21_23-12-12.tar.gz: OK
+[2025-11-21 23:12:12] INFO: Checksum OK: backup-2025-11-21_23-12-12.tar.gz
+[2025-11-21 23:12:12] INFO: Archive integrity test passed: backup-2025-11-21_23-12-12.tar.gz
+[2025-11-21 23:12:12] INFO: Running cleanup (daily=7 weekly=4 monthly=3)
+[2025-11-21 23:12:13] INFO: Cleanup finished
+[2025-11-21 23:12:13] INFO: Backup job finished
+[2025-11-21 23:12:14] INFO: Starting backup: test_data -> ./backups/daily/backup-2025-11-21_23-12-14.tar.gz
+[2025-11-21 23:12:14] SUCCESS: Backup created: ./backups/daily/backup-2025-11-21_23-12-14.tar.gz
+[2025-11-21 23:12:14] INFO: Verifying checksum for backup-2025-11-21_23-12-14.tar.gz
+./backups/daily/backup-2025-11-21_23-12-14.tar.gz: OK
+[2025-11-21 23:12:14] INFO: Checksum OK: backup-2025-11-21_23-12-14.tar.gz
+[2025-11-21 23:12:14] INFO: Archive integrity test passed: backup-2025-11-21_23-12-14.tar.gz
+[2025-11-21 23:12:14] INFO: Running cleanup (daily=7 weekly=4 monthly=3)
+[2025-11-21 23:12:14] INFO: Cleanup finished
+[2025-11-21 23:12:14] INFO: Backup job finished
+[2025-11-21 23:12:15] INFO: Starting backup: test_data -> ./backups/daily/backup-2025-11-21_23-12-15.tar.gz
+[2025-11-21 23:12:15] SUCCESS: Backup created: ./backups/daily/backup-2025-11-21_23-12-15.tar.gz
+[2025-11-21 23:12:15] INFO: Verifying checksum for backup-2025-11-21_23-12-15.tar.gz
+./backups/daily/backup-2025-11-21_23-12-15.tar.gz: OK
+[2025-11-21 23:12:15] INFO: Checksum OK: backup-2025-11-21_23-12-15.tar.gz
+[2025-11-21 23:12:15] INFO: Archive integrity test passed: backup-2025-11-21_23-12-15.tar.gz
+[2025-11-21 23:12:15] INFO: Running cleanup (daily=7 weekly=4 monthly=3)
+[2025-11-21 23:12:15] INFO: Cleanup finished
+[2025-11-21 23:12:15] INFO: Backup job finished
+[2025-11-21 23:12:17] INFO: Starting backup: test_data -> ./backups/daily/backup-2025-11-21_23-12-17.tar.gz
+[2025-11-21 23:12:17] SUCCESS: Backup created: ./backups/daily/backup-2025-11-21_23-12-17.tar.gz
+[2025-11-21 23:12:17] INFO: Verifying checksum for backup-2025-11-21_23-12-17.tar.gz
+./backups/daily/backup-2025-11-21_23-12-17.tar.gz: OK
+[2025-11-21 23:12:17] INFO: Checksum OK: backup-2025-11-21_23-12-17.tar.gz
+[2025-11-21 23:12:17] INFO: Archive integrity test passed: backup-2025-11-21_23-12-17.tar.gz
+[2025-11-21 23:12:17] INFO: Running cleanup (daily=7 weekly=4 monthly=3)
+[2025-11-21 23:12:17] INFO: Cleanup finished
+[2025-11-21 23:12:17] INFO: Backup job finished
+[2025-11-21 23:12:18] INFO: Starting backup: test_data -> ./backups/daily/backup-2025-11-21_23-12-18.tar.gz
+[2025-11-21 23:12:18] SUCCESS: Backup created: ./backups/daily/backup-2025-11-21_23-12-18.tar.gz
+[2025-11-21 23:12:18] INFO: Verifying checksum for backup-2025-11-21_23-12-18.tar.gz
+./backups/daily/backup-2025-11-21_23-12-18.tar.gz: OK
+[2025-11-21 23:12:18] INFO: Checksum OK: backup-2025-11-21_23-12-18.tar.gz
+[2025-11-21 23:12:18] INFO: Archive integrity test passed: backup-2025-11-21_23-12-18.tar.gz
+[2025-11-21 23:12:18] INFO: Running cleanup (daily=7 weekly=4 monthly=3)
+[2025-11-21 23:12:18] INFO: Deleted old backup: ./backups/daily/backup-2025-11-21_22-48-27.tar.gz
+[2025-11-21 23:12:19] INFO: Cleanup finished
+[2025-11-21 23:12:19] INFO: Backup job finished
+[2025-11-21 23:12:24] INFO: Starting backup: test_data -> ./backups/daily/backup-2025-11-21_23-12-24.tar.gz
+[2025-11-21 23:12:24] SUCCESS: Backup created: ./backups/daily/backup-2025-11-21_23-12-24.tar.gz
+[2025-11-21 23:12:24] INFO: Verifying checksum for backup-2025-11-21_23-12-24.tar.gz
+./backups/daily/backup-2025-11-21_23-12-24.tar.gz: OK
+[2025-11-21 23:12:24] INFO: Checksum OK: backup-2025-11-21_23-12-24.tar.gz
+[2025-11-21 23:12:24] INFO: Archive integrity test passed: backup-2025-11-21_23-12-24.tar.gz
+[2025-11-21 23:12:24] INFO: Running cleanup (daily=7 weekly=4 monthly=3)
+[2025-11-21 23:12:24] INFO: Deleted old backup: ./backups/daily/backup-2025-11-21_22-56-28.tar.gz
+[2025-11-21 23:12:24] INFO: Cleanup finished
+[2025-11-21 23:12:24] INFO: Backup job finished
+[2025-11-21 23:12:25] INFO: Starting backup: test_data -> ./backups/daily/backup-2025-11-21_23-12-25.tar.gz
+[2025-11-21 23:12:25] SUCCESS: Backup created: ./backups/daily/backup-2025-11-21_23-12-25.tar.gz
+[2025-11-21 23:12:25] INFO: Verifying checksum for backup-2025-11-21_23-12-25.tar.gz
+./backups/daily/backup-2025-11-21_23-12-25.tar.gz: OK
+[2025-11-21 23:12:25] INFO: Checksum OK: backup-2025-11-21_23-12-25.tar.gz
+[2025-11-21 23:12:25] INFO: Archive integrity test passed: backup-2025-11-21_23-12-25.tar.gz
+[2025-11-21 23:12:25] INFO: Running cleanup (daily=7 weekly=4 monthly=3)
+[2025-11-21 23:12:25] INFO: Deleted old backup: ./backups/daily/backup-2025-11-21_23-10-47.tar.gz
+[2025-11-21 23:12:25] INFO: Cleanup finished
+[2025-11-21 23:12:25] INFO: Backup job finished
+[2025-11-21 23:12:27] INFO: Starting backup: test_data -> ./backups/daily/backup-2025-11-21_23-12-27.tar.gz
+[2025-11-21 23:12:27] SUCCESS: Backup created: ./backups/daily/backup-2025-11-21_23-12-27.tar.gz
+[2025-11-21 23:12:27] INFO: Verifying checksum for backup-2025-11-21_23-12-27.tar.gz
+./backups/daily/backup-2025-11-21_23-12-27.tar.gz: OK
+[2025-11-21 23:12:27] INFO: Checksum OK: backup-2025-11-21_23-12-27.tar.gz
+[2025-11-21 23:12:27] INFO: Archive integrity test passed: backup-2025-11-21_23-12-27.tar.gz
+[2025-11-21 23:12:27] INFO: Running cleanup (daily=7 weekly=4 monthly=3)
+[2025-11-21 23:12:27] INFO: Deleted old backup: ./backups/daily/backup-2025-11-21_23-12-12.tar.gz
+[2025-11-21 23:12:27] INFO: Cleanup finished
+[2025-11-21 23:12:27] INFO: Backup job finished
+[2025-11-21 23:12:28] INFO: Starting backup: test_data -> ./backups/daily/backup-2025-11-21_23-12-28.tar.gz
+[2025-11-21 23:12:28] SUCCESS: Backup created: ./backups/daily/backup-2025-11-21_23-12-28.tar.gz
+[2025-11-21 23:12:28] INFO: Verifying checksum for backup-2025-11-21_23-12-28.tar.gz
+./backups/daily/backup-2025-11-21_23-12-28.tar.gz: OK
+[2025-11-21 23:12:28] INFO: Checksum OK: backup-2025-11-21_23-12-28.tar.gz
+[2025-11-21 23:12:28] INFO: Archive integrity test passed: backup-2025-11-21_23-12-28.tar.gz
+[2025-11-21 23:12:28] INFO: Running cleanup (daily=7 weekly=4 monthly=3)
+[2025-11-21 23:12:28] INFO: Deleted old backup: ./backups/daily/backup-2025-11-21_23-12-14.tar.gz
+[2025-11-21 23:12:28] INFO: Cleanup finished
+[2025-11-21 23:12:28] INFO: Backup job finished
+[2025-11-21 23:12:30] INFO: Starting backup: test_data -> ./backups/daily/backup-2025-11-21_23-12-30.tar.gz
+[2025-11-21 23:12:30] SUCCESS: Backup created: ./backups/daily/backup-2025-11-21_23-12-30.tar.gz
+[2025-11-21 23:12:30] INFO: Verifying checksum for backup-2025-11-21_23-12-30.tar.gz
+./backups/daily/backup-2025-11-21_23-12-30.tar.gz: OK
+[2025-11-21 23:12:30] INFO: Checksum OK: backup-2025-11-21_23-12-30.tar.gz
+[2025-11-21 23:12:30] INFO: Archive integrity test passed: backup-2025-11-21_23-12-30.tar.gz
+[2025-11-21 23:12:30] INFO: Running cleanup (daily=7 weekly=4 monthly=3)
+[2025-11-21 23:12:30] INFO: Deleted old backup: ./backups/daily/backup-2025-11-21_23-12-15.tar.gz
+[2025-11-21 23:12:30] INFO: Cleanup finished
+[2025-11-21 23:12:30] INFO: Backup job finished
+[2025-11-21 23:13:25] INFO: Starting backup: test_data -> ./backups/daily/backup-2025-11-21_23-13-25.tar.gz
+[2025-11-21 23:13:25] SUCCESS: Backup created: ./backups/daily/backup-2025-11-21_23-13-25.tar.gz
+[2025-11-21 23:13:25] INFO: Verifying checksum for backup-2025-11-21_23-13-25.tar.gz
+./backups/daily/backup-2025-11-21_23-13-25.tar.gz: OK
+[2025-11-21 23:13:25] INFO: Checksum OK: backup-2025-11-21_23-13-25.tar.gz
+[2025-11-21 23:13:25] INFO: Archive integrity test passed: backup-2025-11-21_23-13-25.tar.gz
+[2025-11-21 23:13:25] INFO: Running cleanup (daily=7 weekly=4 monthly=3)
+[2025-11-21 23:13:25] INFO: Deleted old backup: ./backups/daily/backup-2025-11-21_23-12-30.tar.gz
+[2025-11-21 23:13:25] INFO: Cleanup finished
+[2025-11-21 23:13:25] INFO: Backup job finished
+[2025-11-21 23:14:09] INFO: Restoring backups/daily/backup-2025-11-21_23-13-25.tar.gz -> restore_target
+[2025-11-21 23:14:09] SUCCESS: Restore completed: backups/daily/backup-2025-11-21_23-13-25.tar.gz -> restore_target
+[2025-11-21 23:14:22] DRYRUN: Would extract backups/daily/backup-2025-11-21_23-13-25.tar.gz to restore_target2
